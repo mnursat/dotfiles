@@ -1,0 +1,37 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbs and system
+Thumbs.db
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+*.swx
+*.tmp
+
+# Vim/Neovim backups, swap and undo
+.*.swp
+*.un~
+undo/
+backup/
+session.vim
+
+# VS Code / JetBrains
+.vscode/
+.idea/
+
+# Node/Python
+node_modules/
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# Sensitive files - don't commit private keys or envs
+*.pem
+*.key
+.env
